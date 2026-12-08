@@ -1,0 +1,9 @@
+public class ifExample{
+	public static void main(String[] args) {
+	//defining an ' age' variable
+	int age = 30;
+	//checking the age 
+	if(age>25){
+		System.out.print("Age is greater than25");}	
+	}
+}
